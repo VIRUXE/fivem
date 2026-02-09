@@ -1542,6 +1542,7 @@
 			<Name>PM_PANE_GENERAL</Name>
 			<Categories>
 				<Item>PAUSE</Item>
+				<Item>SWITCH_CAMERA</Item>
 				<Item>GENERAL</Item>
 				<Item>CONTEXT</Item>
 			</Categories>
